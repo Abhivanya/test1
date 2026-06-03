@@ -1,43 +1,56 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Heart, MessageCircle, Laugh, Calendar, Star, Sparkles } from "lucide-react";
+import {
+  Heart,
+  MessageCircle,
+  Laugh,
+  Calendar,
+  Star,
+  Sparkles,
+} from "lucide-react";
 
 const memories = [
   {
     icon: MessageCircle,
     title: "First Conversation",
-    description: "The moment our hearts first connected through words. I knew something special was beginning.",
+    description:
+      "The moment our hearts first connected through words. I knew something special was beginning.",
     color: "bg-pink-100",
   },
   {
     icon: Laugh,
     title: "First Laugh Together",
-    description: "Your laugh became my favorite sound in the entire world. Pure joy.",
+    description:
+      "Your laugh became my favorite sound in the entire world. Pure joy.",
     color: "bg-lavender",
   },
   {
     icon: Calendar,
-    title: "First Date",
-    description: "Nervous hearts, excited smiles, and the beginning of our beautiful story.",
+    title: "First Meet",
+    description:
+      "Nervous hearts, excited smiles, and the beginning of our beautiful story.",
     color: "bg-rose-100",
   },
   {
     icon: Star,
     title: "Special Memories",
-    description: "Every moment with you becomes a treasure I hold close to my heart.",
+    description:
+      "Every moment with you becomes a treasure I hold close to my heart.",
     color: "bg-amber-50",
   },
   {
     icon: Heart,
     title: "Fun Moments",
-    description: "All the laughter, adventures, and silly times that made us, us.",
+    description:
+      "All the laughter, adventures, and silly times that made us, us.",
     color: "bg-pink-50",
   },
   {
     icon: Sparkles,
     title: "Future Dreams",
-    description: "A lifetime of love, adventures, and happiness awaits us together.",
+    description:
+      "A lifetime of love, adventures, and happiness awaits us together.",
     color: "bg-purple-50",
   },
 ];
@@ -55,7 +68,9 @@ export function MemoryTimeline() {
           <h2 className="text-3xl md:text-5xl font-serif text-foreground mb-4">
             Our Memory Timeline
           </h2>
-          <p className="text-muted-foreground">Every moment with you is precious</p>
+          <p className="text-muted-foreground">
+            Every moment with you is precious
+          </p>
         </motion.div>
 
         <div className="relative">

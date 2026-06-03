@@ -160,13 +160,23 @@ export function ForgivenessSection() {
                     }}
                     className="absolute text-2xl"
                   >
-                    {["❤️", "💕", "💗", "💖", "🌹"][Math.floor(Math.random() * 5)]}
+                    {
+                      ["❤️", "💕", "💗", "💖", "🌹"][
+                        Math.floor(Math.random() * 5)
+                      ]
+                    }
                   </motion.div>
                 ))}
               </div>
             </motion.div>
           )}
         </AnimatePresence>
+        <div className="pt-4 text-sm">
+          Sorry there is no Option to say No, I just want to make sure you know
+          how much I love you and how sorry I am. I hope this little website can
+          show you how much you mean to me and how much I want to make things
+          right. Please forgive me, my love.
+        </div>
       </div>
     </section>
   );

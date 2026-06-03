@@ -26,7 +26,7 @@ const reasons = [
   },
   {
     emoji: "😘",
-    title: "Your Cute Anger",
+    title: "Your Cute Mood Swings",
     back: "Even when you&apos;re mad at me, you&apos;re the most adorable person. I can&apos;t help but smile.",
   },
   {
@@ -36,7 +36,13 @@ const reasons = [
   },
 ];
 
-function FlipCard({ reason, index }: { reason: typeof reasons[0]; index: number }) {
+function FlipCard({
+  reason,
+  index,
+}: {
+  reason: (typeof reasons)[0];
+  index: number;
+}) {
   const [isFlipped, setIsFlipped] = useState(false);
 
   return (
@@ -62,7 +68,9 @@ function FlipCard({ reason, index }: { reason: typeof reasons[0]; index: number 
           style={{ backfaceVisibility: "hidden" }}
         >
           <span className="text-5xl">{reason.emoji}</span>
-          <h3 className="text-lg font-medium text-foreground">{reason.title}</h3>
+          <h3 className="text-lg font-medium text-foreground">
+            {reason.title}
+          </h3>
         </div>
 
         {/* Back */}
@@ -92,7 +100,9 @@ export function ReasonsLove() {
           <h2 className="text-3xl md:text-5xl font-serif text-foreground mb-4">
             Reasons Why I Love You
           </h2>
-          <p className="text-muted-foreground">Tap or hover to reveal my heart</p>
+          <p className="text-muted-foreground">
+            Tap or hover to reveal my heart
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -76,7 +76,7 @@ export function HeroSection() {
           transition={{ delay: 0.3, duration: 0.8 }}
           className="text-4xl md:text-6xl lg:text-7xl font-serif text-foreground mb-6 text-balance"
         >
-          I Know I Hurt You...
+          I Know I Hurt You... Shi
         </motion.h1>
 
         <motion.p
